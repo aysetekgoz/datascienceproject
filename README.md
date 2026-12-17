@@ -4,7 +4,7 @@
 - **Student Name:** Ayşe Saliha Tekgöz
 - **Student Number:** 0515230008
 - **GitHub Repository:** [https://github.com/aysetekgoz/datascienceproject](https://github.com/aysetekgoz/datascienceproject)
-- **Deployed Streamlit App:** [https://pds-streamlit-0515230008.streamlit.app](https://pds-streamlit-0515230008.streamlit.app)
+- **Deployed Streamlit App:** [https://datascienceproject-soilerosion.streamlit.app/](https://datascienceproject-soilerosion.streamlit.app/)
 
 ---
 
